@@ -23,12 +23,8 @@ CheckEnv prevents these by providing a **clear, minimal check** at runtime or pr
 
 ## 📁 What's in This Wiki?
 
-- [🔧 Setup & Installation](https://github.com/yourname/checkenv/wiki/Setup-&-Installation)
-- [⚙️ How It Works](https://github.com/yourname/checkenv/wiki/How-It-Works)
-- [🧪 Example Use Cases](https://github.com/yourname/checkenv/wiki/Example-Use-Cases)
-- [🔄 GitHub–Jira Integration](https://github.com/yourname/checkenv/wiki/GitHub–Jira-Integration)
-- [📑 API/CLI Reference](https://github.com/yourname/checkenv/wiki/CLI-Reference)
-- [💬 FAQ](https://github.com/yourname/checkenv/wiki/FAQ)
+- [🔧 Setup & Installation](https://github.com/MasterNikPro/CheckEnv/wiki/Setup-&-Installation)
+
 
 ---
 
